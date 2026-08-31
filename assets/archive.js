@@ -4,10 +4,11 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("archive-placeholder").innerHTML = `<aside class="sidebar-archive">
   <h2>Arhiv</h2>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(75)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(76)</span></summary>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2026/08/">avgust 2026</a>&nbsp;<span class="post-count" dir="ltr">(7)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/08/">avgust 2026</a>&nbsp;<span class="post-count" dir="ltr">(8)</span></summary>
       <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/08/mezakla/">Mežakla</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/08/razdrto-caven-soriska-planina-trzic/">Razdrto - Čaven - Soriška planina - Tržič</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/08/breiter-kopf-ganges-dobratsch/">Breiter Kopf, Ganges, Dobratsch</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/08/gmund/">Gmünd</a></li>

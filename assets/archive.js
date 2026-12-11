@@ -4,7 +4,65 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("archive-placeholder").innerHTML = `<aside class="sidebar-archive">
   <h2>Arhiv</h2>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(76)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(114)</span></summary>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(2)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/dobrca/">Dobrča</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/ladinger-spitz/">Ladinger Spitz</a></li>
+      </ul>
+    </details>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/11/">november 2026</a>&nbsp;<span class="post-count" dir="ltr">(5)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/11/kanin/">Kanin</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/11/dovska-baba/">Dovška Baba</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/11/monte-san-simeone/">Monte San Simeone</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/11/jelenkamen-spanov-vrh/">Jelenkamen, Španov vrh</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/11/wollaner-nock/">Wöllaner Nock</a></li>
+      </ul>
+    </details>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/10/">oktober 2026</a>&nbsp;<span class="post-count" dir="ltr">(4)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/10/30-ljubljanski-maraton/">30. Ljubljanski maraton</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/10/pokljuska-soteska/">Pokljuška soteska</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/10/kordezeva-glava/">Kordeževa glava</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/10/polinik/">Polinik</a></li>
+      </ul>
+    </details>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/09/">september 2026</a>&nbsp;<span class="post-count" dir="ltr">(27)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/kamplnock/">Kamplnock</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/ferata-gerardo-sega/">ferata Gerardo Sega</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/monte-baldo/">Monte Baldo</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/pain-de-sucre/">Pain de Sucre</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/fort-queyras/">Fort Queyras</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/pra-premier/">Pra Premier</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/pic-de-rochebrune/">Pic de Rochebrune</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/croix-de-toulouse/">Croix de Toulouse</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/le-grand-galibier/">Le Grand Galibier</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/fort-du-telegraphe/">Fort du Télégraphe</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/via-ferrata-du-diable/">Via ferrata du Diable</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/pointe-de-ronce/">Pointe de Ronce</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/mont-chaberton/">Mont Chaberton</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/crete-du-chardonnet/">Crête du Chardonnet</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/col-du-lautaret/">Col du Lautaret</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/mines-du-grand-clot/">Mines Du Grand Clôt</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/la-cascade-de-la-pisse/">La cascade de la Pisse</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/mont-de-lans/">Mont-de-Lans</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/neron/">Néron</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/bastille/">Bastille</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/les-plates-de-la-daille/">Les Plates de la Daille</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/aiguille-de-la-grande-sassiere/">Aiguille de la Grande Sassière</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/pointe-de-lancebranlette/">Pointe de Lancebranlette</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/plan-du-bois/">Plan du Bois</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/monte-emilius/">Monte Emilius</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/monte-resegone/">Monte Resegone</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/09/francija/">Francija</a></li>
+      </ul>
+    </details>
     <details class="month-group">
       <summary><a href="https://matejlangus.github.io/map/posts/2026/08/">avgust 2026</a>&nbsp;<span class="post-count" dir="ltr">(8)</span></summary>
       <ul>

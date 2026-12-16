@@ -4,10 +4,11 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("archive-placeholder").innerHTML = `<aside class="sidebar-archive">
   <h2>Arhiv</h2>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(115)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(116)</span></summary>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(3)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(4)</span></summary>
       <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/storzic/">Storžič</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/begunjscica-srednji-vrh/">Begunjščica, Srednji vrh</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/dobrca/">Dobrča</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/ladinger-spitz/">Ladinger Spitz</a></li>

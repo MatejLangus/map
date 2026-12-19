@@ -1099,7 +1099,27 @@ MARATON FRANJA</a></li>
     </details>
   </details>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2020/">2020</a>&nbsp;<span class="post-count" dir="ltr">(37)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2020/">2020</a>&nbsp;<span class="post-count" dir="ltr">(47)</span></summary>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2020/10/">oktober 2020</a>&nbsp;<span class="post-count" dir="ltr">(6)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/rindernock/">Rindernock</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/slap-peracica/">slap Peračica</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/gartnerkofel/">Gartnerkofel</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/torre-clampil/">Torre Clampil</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/kladivo/">Kladivo 🚲&amp;🥾</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/10/ferati-jerm-n-in-hvadnik/">ferati Jerm&#x27;n in Hvadnik</a></li>
+      </ul>
+    </details>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2020/09/">september 2020</a>&nbsp;<span class="post-count" dir="ltr">(4)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/09/rotschitzaklettersteig/">Rotschitzaklettersteig</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/09/bockstein-mallnitz/">Böckstein - Mallnitz</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/09/monte-coglians/">Monte Cogliàns</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2020/09/tegoska-planina/">Tegoška planina 🚲&amp;🥾</a></li>
+      </ul>
+    </details>
     <details class="month-group">
       <summary><a href="https://matejlangus.github.io/map/posts/2020/08/">avgust 2020</a>&nbsp;<span class="post-count" dir="ltr">(2)</span></summary>
       <ul>

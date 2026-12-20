@@ -1006,7 +1006,7 @@ MARATON FRANJA</a></li>
     </details>
   </details>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2021/">2021</a>&nbsp;<span class="post-count" dir="ltr">(65)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2021/">2021</a>&nbsp;<span class="post-count" dir="ltr">(74)</span></summary>
     <details class="month-group">
       <summary><a href="https://matejlangus.github.io/map/posts/2021/12/">december 2021</a>&nbsp;<span class="post-count" dir="ltr">(11)</span></summary>
       <ul>
@@ -1080,7 +1080,7 @@ MARATON FRANJA</a></li>
       </ul>
     </details>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2021/08/">avgust 2021</a>&nbsp;<span class="post-count" dir="ltr">(13)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2021/08/">avgust 2021</a>&nbsp;<span class="post-count" dir="ltr">(20)</span></summary>
       <ul>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/spodnji-plot/">Spodnji plot</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/ferata-siroka-polica/">ferata Široka polica</a></li>
@@ -1095,6 +1095,20 @@ MARATON FRANJA</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/prisank/">Prisank</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/triglav/">Triglav</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/zeljava/">Željava</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/gola-pljesevica/">Gola Plješevica</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/bihac/">Bihać</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/ostrozac/">Ostrožac</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/bosanska-krupa/">Bosanska Krupa</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/drvar/">Drvar</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/dinara/">Dinara</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/cikola/">Čikola</a></li>
+      </ul>
+    </details>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2021/07/">julij 2021</a>&nbsp;<span class="post-count" dir="ltr">(2)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/07/zelenica/">Zelenica</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/07/ceska-koca-koca-na-ledinah/">Češka koča, koča na Ledinah</a></li>
       </ul>
     </details>
   </details>

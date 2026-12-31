@@ -4,10 +4,13 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("archive-placeholder").innerHTML = `<aside class="sidebar-archive">
   <h2>Arhiv</h2>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(116)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(119)</span></summary>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(4)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(7)</span></summary>
       <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/sebenje/">Sebenje</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/wintertalernock/">Wintertalernock</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2026/12/peilternock-barenaunock/">Peilternock, Bärenaunock</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/storzic/">Storžič</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/begunjscica-srednji-vrh/">Begunjščica, Srednji vrh</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2026/12/dobrca/">Dobrča</a></li>
@@ -1006,7 +1009,7 @@ MARATON FRANJA</a></li>
     </details>
   </details>
   <details open>
-    <summary><a href="https://matejlangus.github.io/map/posts/2021/">2021</a>&nbsp;<span class="post-count" dir="ltr">(74)</span></summary>
+    <summary><a href="https://matejlangus.github.io/map/posts/2021/">2021</a>&nbsp;<span class="post-count" dir="ltr">(78)</span></summary>
     <details class="month-group">
       <summary><a href="https://matejlangus.github.io/map/posts/2021/12/">december 2021</a>&nbsp;<span class="post-count" dir="ltr">(11)</span></summary>
       <ul>
@@ -1080,7 +1083,7 @@ MARATON FRANJA</a></li>
       </ul>
     </details>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2021/08/">avgust 2021</a>&nbsp;<span class="post-count" dir="ltr">(20)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2021/08/">avgust 2021</a>&nbsp;<span class="post-count" dir="ltr">(22)</span></summary>
       <ul>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/spodnji-plot/">Spodnji plot</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/ferata-siroka-polica/">ferata Široka polica</a></li>
@@ -1099,15 +1102,19 @@ MARATON FRANJA</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/bihac/">Bihać</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/ostrozac/">Ostrožac</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/bosanska-krupa/">Bosanska Krupa</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/bosanski-petrovac/">Bosanski Petrovac</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/drvar/">Drvar</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/08/knin/">Knin</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/dinara/">Dinara</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/08/cikola/">Čikola</a></li>
       </ul>
     </details>
     <details class="month-group">
-      <summary><a href="https://matejlangus.github.io/map/posts/2021/07/">julij 2021</a>&nbsp;<span class="post-count" dir="ltr">(2)</span></summary>
+      <summary><a href="https://matejlangus.github.io/map/posts/2021/07/">julij 2021</a>&nbsp;<span class="post-count" dir="ltr">(4)</span></summary>
       <ul>
         <li><a href="https://matejlangus.github.io/map/posts/2021/07/zelenica/">Zelenica</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/07/grintovec-dolgi-hrbet/">Grintovec, Dolgi hrbet</a></li>
+        <li><a href="https://matejlangus.github.io/map/posts/2021/07/brana-rinke-skuta/">Brana, Rinke, Skuta</a></li>
         <li><a href="https://matejlangus.github.io/map/posts/2021/07/ceska-koca-koca-na-ledinah/">Češka koča, koča na Ledinah</a></li>
       </ul>
     </details>

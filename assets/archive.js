@@ -4,6 +4,15 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("archive-placeholder").innerHTML = `<aside class="sidebar-archive">
   <h2>Arhiv</h2>
   <details open>
+    <summary><a href="https://matejlangus.github.io/map/posts/2027/">2027</a>&nbsp;<span class="post-count" dir="ltr">(1)</span></summary>
+    <details class="month-group">
+      <summary><a href="https://matejlangus.github.io/map/posts/2027/01/">januar 2027</a>&nbsp;<span class="post-count" dir="ltr">(1)</span></summary>
+      <ul>
+        <li><a href="https://matejlangus.github.io/map/posts/2027/01/gaipahohe/">Gaipahöhe</a></li>
+      </ul>
+    </details>
+  </details>
+  <details open>
     <summary><a href="https://matejlangus.github.io/map/posts/2026/">2026</a>&nbsp;<span class="post-count" dir="ltr">(119)</span></summary>
     <details class="month-group">
       <summary><a href="https://matejlangus.github.io/map/posts/2026/12/">december 2026</a>&nbsp;<span class="post-count" dir="ltr">(7)</span></summary>
